@@ -1,0 +1,706 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+}
+
+.banner {
+  position:sticky;
+  top: 0px;
+  z-index: 100;
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.249);
+}
+.hero {
+  position: relative;
+  /* top: 120px; */
+  height: 600px;
+  width: 100vw;
+  background: linear-gradient(
+    154deg,
+    rgba(2, 0, 36, 1) 0%,
+    rgba(9, 9, 118, 1) 56%,
+    rgba(9, 9, 121, 1) 80%,
+    rgba(0, 212, 255, 1) 100%
+  );
+  display: flex;
+  justify-content: center;
+}
+
+.top-bar {
+  height: 35px;
+  width: 100vw;
+  background-color: #080763;
+  display: flex;
+}
+
+#top-bar-container {
+  height: 35px;
+  width: 75%;
+  color: white;
+  background-color: #080763;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#isl > #college {
+  color: #1e40af;
+}
+
+#add {
+  color: #86efac;
+}
+
+.info {
+  height: 90px;
+  width: 100vw;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+}
+
+#info-conatiner {
+  height: 90px;
+  width: 75%;
+  background-color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#logo {
+  height: 45px;
+  width: 45px;
+  margin-right: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#isl {
+  display: flex;
+}
+
+#lists {
+  display: flex;
+  flex-direction: row;
+  gap: 28px;
+  list-style: none;
+}
+
+ 
+
+#hero-left {
+  display: flex;
+  flex-direction: column;
+}
+
+#hero-conatiner {
+  height: 600px;
+  width: 75%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+#hero-shape {
+  font-size: 30px;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+}
+
+#shape {
+  color: white;
+}
+
+#pharma {
+  color:aquamarine;
+}
+
+#join-isl {
+  color: #dbeafe;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+}
+
+#admin {
+  height: 22px;
+  width: 250px;
+  color: white;
+  border-radius: 5px;
+  background-color: #22c55e;
+  padding: 10px 20px;
+  margin: 20px 0 20px 0;
+  text-align: center;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-weight: 500px;
+}
+
+#pro {
+  height: 55px;
+  width: 180px;
+  padding: 15px;
+  border-radius: 5px;
+  border: 0px solid white;
+  background-color: white;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-weight: 500px;
+  margin-right: 7px;
+}
+
+#us {
+  height: 55px;
+  width: 150px;
+  padding: 10px;
+  color: white;
+  border: 2px solid white;
+  border-radius: 5px;
+  background-color: #1e40af00;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-weight: 500px;
+}
+
+#us:hover {
+  color: blue;
+  transition: ease-in 0.3s;
+  background-color: white;
+}
+
+#hero-right {
+  display: flex;
+  justify-content: center;
+  align-items: end;
+}
+
+#isl-img {
+  height: 400px;
+  width: 550px;
+  border-radius: 20px;
+}
+
+.third-class {
+  height: 250px;
+  width: 100vw;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#why-third {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  margin-bottom: 18px;
+}
+
+#exp-third {
+  text-align: center;
+  color: #4b5563;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+}
+
+.forth-section {
+  height: 450px;
+  width: 100vw;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+}
+
+#four {
+  height: 450px;
+  width: 75%;
+  background-color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#div10 {
+  height: 310px;
+  width: 275px;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.122);
+}
+
+#logo10 {
+  height: 40px;
+  width: 40px;
+  background-color: white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#logo-info {
+  padding: 20px;
+}
+
+#logo-info1 {
+  margin: 20px;
+  margin-bottom: 20px;
+}
+
+.five {
+  height: 650px;
+  width: 100vw;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+}
+
+#five-conatiner {
+  height: 650px;
+  width: 75%;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+#five-left {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+#five-up {
+  margin: 20px 0;
+}
+
+#five-p {
+  line-height: 30px;
+  margin-bottom: 30px;
+}
+
+#five-list {
+  line-height: 35px;
+}
+
+#five-button {
+  height: 40px;
+  width: 150px;
+  color: white;
+  background-color: blue;
+  border-radius: 6px;
+  border: 0 solid;
+  margin-top: 20px;
+}
+
+#five-button:hover {
+  background-color: rgb(26, 26, 169);
+}
+
+#five-img {
+  height: 420px;
+  width: 580px;
+  border-radius: 10px;
+}
+
+.six {
+  height: 230px;
+  width: 100vw;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+}
+
+#lead {
+  margin-bottom: 15px;
+}
+
+#guid {
+  font-weight: 500;
+  color: #4b5563;
+}
+
+.seven {
+  height: 400px;
+  width: 100vw;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+}
+
+#seven-conatiner {
+  height: 400px;
+  width: 75%;
+  background-color: white;
+  display: flex;
+  flex-direction: row;
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.248);
+  border-radius: 20px;
+}
+
+#seven-left {
+  height: 400px;
+  width: 1000px;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#seven-img img {
+  height: 300px;
+  width: 300px;
+  border-radius: 50%;
+}
+
+#seven-right {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  gap: 9px;
+}
+
+#vice {
+  margin-top: -5px;
+}
+
+#mba {
+  margin-top: -5px;
+  margin-bottom: 10px;
+}
+
+#mr {
+  margin-bottom: 20px;
+}
+
+#under {
+  color: #1e40af;
+  border: 0px solid;
+  background-color: #eff6ff;
+  border-radius: 5px;
+  padding: 20px;
+  margin-right: 10px;
+}
+
+.eight {
+  height: 350px;
+  width: 100vw;
+  background: linear-gradient(
+    90deg,
+    rgba(42, 123, 155, 1) 0%,
+    rgba(87, 199, 133, 1) 50%,
+    rgba(237, 221, 83, 1) 100%
+  );
+  display: flex;
+  justify-content: center;
+  margin-top: 100px;
+}
+#eight-conatiner {
+  height: 350px;
+  width: 75%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+}
+
+#ready {
+  color: white;
+  margin-bottom: 20px;
+}
+
+#join-eight {
+  color: white;
+}
+
+#button-eight {
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
+}
+
+#apply-eight {
+  height: 50px;
+  width: 170px;
+  padding: 20px 10px;
+  border: 2px solid white;
+  border-radius: 5px;
+  margin: 25px 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#get-eight {
+  height: 50px;
+  width: 170px;
+  padding: 20px 10px;
+  border: 2px solid white;
+  border-radius: 5px;
+  margin: 25px 5px;
+  color: white;
+  background-color: rgba(127, 255, 212, 0);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#get-eight:hover {
+  background-color: white;
+  color: #1e40af;
+  transition: ease-in 0.3s;
+}
+
+.nine {
+  height: 350px;
+  width: 100vw;
+  background-color: #111827;
+  display: flex;
+  justify-content: center;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  list-style: none;
+}
+
+#nine-conatiner {
+  height: 330px;
+  width: 75%;
+  background-color: #111827;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  color: #9ca3af;
+}
+
+#nine-img img {
+  height: 50px;
+  width: 50px;
+}
+
+#nine-logo-isl {
+  display: flex;
+  justify-content: space-between;
+}
+
+#islpc {
+  color: #9ca3af;
+}
+
+#isl-nine-logo {
+  display: flex;
+  flex-direction: column;
+}
+
+#isl-nine {
+  color: white;
+}
+
+#nine-para {
+  margin-top: 12px;
+  line-height: 28px;
+}
+
+#nine-quick {
+  display: flex;
+  flex-direction: column;
+}
+
+#quick-list {
+  list-style: none;
+  line-height: 35px;
+}
+ 
+#quick {
+  margin-bottom: 20px;
+  color: white;
+}
+
+#pro-list {
+  list-style: none;
+  line-height: 35px;
+}
+
+#gram-nine {
+  margin-bottom: 20px;
+  color: white;
+}
+
+#cont-info {
+  color: white;
+}
+
+#conatct-list {
+  color: #9ca3af;
+  list-style: none;
+  line-height: 35px;
+  margin-top: 20px;
+}
+
+#conatct-nine {
+  margin-bottom: 20px;
+}
+
+#starting-soon {
+  color: #4ad330;
+}
